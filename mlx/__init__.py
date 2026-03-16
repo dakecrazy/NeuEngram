@@ -8,12 +8,32 @@ DakeEngram - MLX Implementation
 __version__ = "0.1.0"
 __author__ = "neucode"
 
-from .engram import EngramConfig, EngramBlock, NgramHashMapping
-from .model import EngramModel
+from .config import EngramConfig, BackboneConfig, DEFAULT_ENGRAM_CONFIG
+from .engram import EngramBlock, EngramModel, MultiHeadEmbedding, ShortConv
+from .ngram_hash import NgramHashMapping, MLXNgramHashMapping
+from .model import (
+    EngramInjectedModel,
+    create_engram_model,
+    load_engram_weights,
+    save_engram_weights,
+)
 
 __all__ = [
+    # Config
     "EngramConfig",
-    "EngramBlock", 
-    "NgramHashMapping",
+    "BackboneConfig",
+    "DEFAULT_ENGRAM_CONFIG",
+    # Core modules
+    "EngramBlock",
     "EngramModel",
+    "MultiHeadEmbedding",
+    "ShortConv",
+    # N-gram hash
+    "NgramHashMapping",
+    "MLXNgramHashMapping",
+    # Model integration
+    "EngramInjectedModel",
+    "create_engram_model",
+    "load_engram_weights",
+    "save_engram_weights",
 ]
