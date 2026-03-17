@@ -1,0 +1,10 @@
+.DS_Store
+.openclaw/
+*.zip
+*.tar.gz
+*.pptx
+*.pdf
+*.html
+node_modules/
+__pycache__/
+*.pyc
