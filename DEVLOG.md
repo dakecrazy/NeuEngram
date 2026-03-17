@@ -42,7 +42,7 @@ gate_confidence_threshold = 0.7
 ```
 
 ### 硬件适配
-- M4 Pro 64GB + MLX
+- Mac M4 Pro 64GB + MLX 框架
 - 内存预估：14-24GB（4-bit）
 - 推理：20-40 tokens/s
 
